@@ -379,6 +379,8 @@ def get_index(self, index_name, dimension=384, metric='cosine', force_recreate=F
         raise
 ```
 
+---
+
 ### Archivo movie_recommender.py 
 
 Este archivo contiene la clase principal MovieVectorDemo, responsable de:
