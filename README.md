@@ -281,6 +281,8 @@ with tab2:
 
 **5. Pestaña “Visualización de Embeddings”**
 
+Genera una representación 2D de los vectores usando PCA, permitiendo observar la distribución espacial de las películas.
+
 ```python
 Reduce los vectores vía PCA para dibujar un gráfico 2D interactivo.
 
@@ -298,6 +300,8 @@ with tab3:
 ```
 
 ![Grafico](./images/Grafico.png)
+
+---
 
 ### Archivo config.py
 El archivo config.py centraliza toda la configuración necesaria para conectarse a Pinecone, gestionar las variables de entorno y obtener/crear un índice vectorial.
